@@ -1,0 +1,267 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px 10px 50px; 
+    background-color: #1B262C;
+    color: white;
+    width : auto;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav > .logo > img {
+    width: 50px;
+    margin-left: 20px;
+}
+
+nav > .menu > ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 3px;
+    font-size: 20px;
+
+}
+
+nav > .menu > ul > li > a {
+    text-decoration: none;
+    color: white;
+}
+
+header {
+    background: url('../webporto/gambar.jpeg');
+    height: 150vh;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    position: relative;
+
+}
+
+header > .bgopacity {
+    background-color: #000;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0.6;
+    top: 0;
+    left: 0;
+}
+
+header > .hal1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 5px;
+    font-size: 50px;
+    text-transform: uppercase;
+}
+
+#about-me > .wrapper {
+    width: 100%;
+    height: 100vh;
+    background-color: #0F4C75;
+}
+
+#about-me > .wrapper > h2 {
+    text-align: center;
+    color: white;   
+    margin: 0px;
+    padding: 70px;
+    font-size: 60px;
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 5px;
+}
+
+#about-me > .wrapper > .profile {
+    display: flex;
+    justify-content: center;
+    margin-left: 0px; 
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+
+#about-me > .wrapper > .profile > .description {
+
+    text-align: justify;
+    color: black;
+    background-color: #BBE1FA;
+    width: 60%;
+    border: 2px solid white;
+    border-radius: 10px;
+    margin: 30px 0px 0px 0px; 
+    padding: 20px 15px 20px 15px;
+    font-size: 20px;
+    font-family: "Arial", sans-serif;
+    
+}
+
+#about-me > .wrapper > .profile > img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 2px solid white;
+    margin: 0px 0px 0px 0px;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.5);;
+    
+}
+
+#education > .wrapper {
+    width: 100%;
+    height: 80vh;
+    background-color: #3282B8;
+
+}
+
+#education > .wrapper > h2 {
+    text-align: center;
+    color: white;   
+    margin: 0px;
+    padding: 70px;
+    font-size: 60px;
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 5px;
+}
+
+#education > .wrapper > .isi {
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    width: auto;
+    padding: 0px 30px 0px 30px;
+    justify-content: center;
+}
+
+#education > .wrapper > .isi > .sekolah {
+    height: 15vh;
+    margin : 0px 40px 0px 40px;
+    background-color: #BBE1Fa;
+    border: 3px solid white;
+    border-radius: 10px;
+    padding: 20px 15px 20px 15px;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.5);
+    display: flex;
+}
+
+#education > .wrapper > .isi > .sekolah > img {
+    width: 60px;
+    height: 60px;
+    top: 0px;
+    left: 55px;
+    position: relative;
+}
+
+#skill > .wrapper {
+    width: 100%;
+    height: 100vh;
+    background-color: #1B262C;
+}   
+
+#skill > .wrapper > h2 {
+    text-align: center;
+    color: white;   
+    margin: 0px;
+    padding: 70px;
+    font-size: 60px;
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 5px;
+}
+
+#skill > .wrapper > .skill-list {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 50% 50%;
+    align-items: center;
+    gap: 50px;
+    padding: 0px 150px 0px 150px;
+}
+
+#skill > .wrapper > .skill-list > .skill-item {
+    width: auto ;
+    height: 10vh;
+    background-color: #BBE1FA;
+    border: 3px solid white;
+    border-radius: 10px;
+    padding: 20px 15px 20px 15px;
+    margin: 0px 30px 0px 30px;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: space-between;
+    font-family: "Arial", sans-serif;
+}
+
+#skill > .wrapper > .skill-list > .skill-item > i {
+    font-size: 60px;
+}
+
+footer > .wrapper {
+    width: auto;
+    height: 10vh;
+    background-color: #0F4C75;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px 10px 50px; 
+    color: white;
+}
+ 
+@media only screen and (max-width: 1024px) {
+    .about-me > .wrapper > .profile > .description {
+        font-size: 16px;
+        width: 40%;
+    }
+    
+    .education > .wrapper > .isi > .sekolah {
+        width: 30%;
+        height: 15vh;
+        margin : 0px 20px 0px 20px;
+        padding: 20px 15px 20px 15px;
+    }
+
+    .education > .wrapper > .isi > .sekolah > img {
+        left: 15px;
+    }
+
+}
+
+@media only screen and (max-width: 900px) {
+    nav > .menu > ul {
+        font-size: 16px;
+        gap: 10px;
+    }
+
+    .education > .wrapper {
+        height: 90vh;
+        background-color: #3282B8;
+
+    }
+
+    .education >.wrapper > .isi {
+        padding: 0px 10px 0px 10px;
+        margin: o;
+        justify-content: center;
+    }
+    .education > .wrapper > .isi > .sekolah {
+        height: 20vh;
+        margin : 0px 10px 0px 10px;
+        padding: 20px 15px 20px 15px;
+    }
+    header {
+    height: 100vh;
+
+    }
+    header > .hal1 {
+    font-size: 30px;
+    }
+}
